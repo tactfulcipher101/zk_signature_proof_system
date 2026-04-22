@@ -125,9 +125,7 @@ To extend this project:
 3. Implement batch verification for multiple signatures
 4. Create a full key recovery mechanism (finding Q from R and signature)
 
-## License
 
-[License to be determined]
 
 ## Author
 
