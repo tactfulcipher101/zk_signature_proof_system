@@ -1,0 +1,6 @@
+[package]
+name = "zk_ecdsa_core"
+type = "bin"
+authors = [""]
+
+[dependencies]
